@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("Cqv5E6wEwLwWvi5PHFsmxHwJJhgqmDv3py5XCtwaK7yy");
+declare_id!("6N4p9VujfTXtDbArpUNQgLhesCaqJNWBMJZjpHSXToUk");
 
 #[program]
 pub mod prediction_market {

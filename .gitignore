@@ -10,6 +10,11 @@ Thumbs.db
 target/
 **/*.rs.bk
 Cargo.lock.bk
+node_modules/
+vendor/
+vscode/
+*.crate
+cargo-meta.json
 
 # ---------------------------
 # Solana / Anchor
